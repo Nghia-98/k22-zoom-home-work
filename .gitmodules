@@ -10,3 +10,6 @@
 [submodule "day-24-zustand-react-query"]
 	path = day-24-zustand-react-query
 	url = https://github.com/Nghia-98/k22-day24-zustand-react-query.git
+[submodule "day-25-react-optimize-form"]
+	path = day-25-react-optimize-form
+	url = https://github.com/Nghia-98/k22-day25-react-optimization-form.git
