@@ -13,3 +13,6 @@
 [submodule "day-25-react-optimize-form"]
 	path = day-25-react-optimize-form
 	url = https://github.com/Nghia-98/k22-day25-react-optimization-form.git
+[submodule "day-26-shadcn-course-catalog"]
+	path = day-26-shadcn-course-catalog
+	url = https://github.com/Nghia-98/k22-day26-shadcn-course-catalog.git
